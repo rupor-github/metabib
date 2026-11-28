@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160"
+     role="img" aria-labelledby="title desc">
+  <title id="title">metabib book metadata extractor</title>
+  <desc id="desc">A book archive and a database feed into a single catalog of metadata records.</desc>
+  <g stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Book archives -->
+    <path d="M10 27V66C22 63 33 66 42 73C51 66 62 63 74 66V27"
+          fill="#dbeafe" stroke="#3b82f6"/>
+    <path d="M42 24C33 17 22 14 10 17V57C22 54 33 57 42 64C51 57 62 54 74 57V17C62 14 51 17 42 24Z"
+          fill="#eff6ff" stroke="#3b82f6"/>
+    <path d="M42 24V64" fill="none" stroke="#3b82f6"/>
+    <path d="M21 32Q27 32 32 36M21 44Q27 44 32 48M52 36Q57 32 63 32M52 48Q57 44 63 44"
+          fill="none" stroke="#60a5fa" stroke-width="4"/>
+
+    <!-- SQL dumps -->
+    <path d="M16 99V133A26 9 0 0 0 68 133V99Z" fill="#dbeafe" stroke="#3b82f6"/>
+    <path d="M16 116A26 9 0 0 0 68 116" fill="none" stroke="#3b82f6"/>
+    <ellipse cx="42" cy="99" rx="26" ry="9" fill="#eff6ff" stroke="#3b82f6"/>
+
+    <!-- Merge into one catalog -->
+    <path d="M88 43H92Q102 43 102 53V70Q102 80 112 80H132
+             M88 117H92Q102 117 102 107V90Q102 80 112 80
+             M122 70L132 80L122 90"
+          fill="none" stroke="#3b82f6"/>
+    <rect x="158" y="27" width="74" height="94" rx="10" fill="#ccfbf1" stroke="#0d9488"/>
+    <rect x="146" y="39" width="74" height="94" rx="10" fill="#f0fdfa" stroke="#0d9488"/>
+    <path d="M174 65H204M174 86H204M174 107H204"
+          fill="none" stroke="#0d9488" stroke-width="5"/>
+    <g fill="#0d9488" stroke="none">
+      <circle cx="160" cy="65" r="3"/>
+      <circle cx="160" cy="86" r="3"/>
+      <circle cx="160" cy="107" r="3"/>
+    </g>
+  </g>
+</svg>

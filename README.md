@@ -1,17 +1,15 @@
 <table>
-  <tr>
-    <td width="120" valign="middle">
-      <img src="docs/library.svg" width="96" alt="metabib" />
-    </td>
-    <td valign="middle">
-      <h1>Metadata extractor from Flibusta/Librusec SQL dumps and FB2/USR archives.</h1>
-    </td>
-  </tr>
+<tr>
+<td width="144" valign="middle"><img src="docs/metabib.svg" width="144" alt="metabib"/></td>
+<td valign="middle"><h1>Extract book metadata from Flibusta/Librusec SQL dumps and FB2/USR archives</h1></td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<a href="https://github.com/rupor-github/metabib/releases"><img src="https://img.shields.io/github/release/rupor-github/metabib.svg" align="middle" alt="GitHub Release"/></a>
+</td>
+<td valign="middle"><strong>Searchable JSONL datasets · INPX catalogs for MyHomeLib and FLibrary</strong></td>
+</tr>
 </table>
-
-## metabib
-
-[![GitHub Release](https://img.shields.io/github/release/rupor-github/metabib.svg)](https://github.com/rupor-github/metabib/releases)
 
 `metabib` builds a searchable, reusable metadata dataset from SQL dumps and book
 archives. Use the JSON Lines dataset in your own tools, or export an INPX catalog
